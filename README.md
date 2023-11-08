@@ -1,5 +1,12 @@
 # 
 
+![p](https://github.com/bell-kevin/homework10cs2350fall2023/blob/main/hyrule1.PNG)
+
+![p](https://github.com/bell-kevin/homework10cs2350fall2023/blob/main/hyrule2.PNG)
+
+![p](https://github.com/bell-kevin/homework10cs2350fall2023/blob/main/hyrule3.PNG)
+
+![p](https://github.com/bell-kevin/homework10cs2350fall2023/blob/main/hyrule.PNG)
 
 == We're Using GitHub Under Protest ==
 
